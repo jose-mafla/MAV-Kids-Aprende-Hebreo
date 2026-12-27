@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAV Kids | Aprende Hebreo Jugando</title>
+    <link rel="icon" type="image/png" href="img/Logo MAV Kids.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Noto+Sans+Hebrew:wght@500;700;800&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css?v=3.0.0">
+</head>
+<body>
+
+    <header class="encabezado">
+        <a href="index.html" class="logo-grupo">
+            <img src="img/Logo MAV Kids.png" alt="Logo de MAV Kids" class="logo-img">
+            <div class="logo">MAV<span>Kids</span></div>
+        </a>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navegacion">
+            ☰
+        </button>
+
+        <div class="navegacion" id="navegacion">
+            <nav class="menu">
+                <a href="#inicio">Inicio</a>
+                <a href="#actividades">Nuestros Niveles</a>
+                <a href="#somos">¿Quiénes somos?</a>
+                <a href="login.html" id="enlace-sesion">Iniciar Sesión</a>
+            </nav>
+
+            <div class="header-acciones">
+                <span id="saludo-usuario" class="saludo-usuario oculto"></span>
+                <a href="registro.html" id="boton-registro" class="boton boton-menu">
+                    Regístrate Gratis
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="portada">
+            <div class="portada-contenido">
+                <span class="etiqueta">CENTRO INFANTIL DE APRENDIZAJE DE HEBREO</span>
+
+                <h1>APRENDE HEBREO JUGANDO CON <span class="marca-destacada">MAV Kids</span></h1>
+
+                <p class="saludo-hebreo-portada">
+                    <span class="hebreo-inline" dir="rtl" lang="he">שָׁלוֹם!</span>
+                    <em>(Shalóm — ¡Hola!)</em> Descubre actividades gratis, interactivas y con audio para aprender el alefato, palabras y cuentos cortos en hebreo.
+                </p>
+
+                <a href="#actividades" class="boton">
+                    Explorar los niveles →
+                </a>
+            </div>
+
+            <div class="portada-visual">
+                <div class="circulo"></div>
+                <img class="computador" src="img/mav-mascot.png" alt="Niño feliz aprendiendo el alefato hebreo con audio en MAV Kids">
+            </div>
+        </section>
+
+        <section class="beneficios">
+            <article>
+                <span class="beneficio-icono">אב</span>
+                <div>
+                    <h3>El Alefato Hebreo</h3>
+                    <p>Explora las 22 letras del alefato y las 5 letras finales (<em>sofit</em>) con su sonido, forma, palabra ejemplo y guía de pronunciación.</p>
+                </div>
+            </article>
+
+            <article>
+                <span class="beneficio-icono">🎧</span>
+                <div>
+                    <h3>Palabras con Audio y Nikud</h3>
+                    <p>Escucha cómo se pronuncia cada palabra, mira sus puntos vocálicos (<em>nikud</em>) y ármala de derecha a izquierda con fichas divertidas.</p>
+                </div>
+            </article>
+
+            <article>
+                <span class="beneficio-icono">📖</span>
+                <div>
+                    <h3>Cuentos Bilingües</h3>
+                    <p>Lee y escucha pequeñas historias en hebreo y español, descubre vocabulario mágico y responde preguntas de comprensión.</p>
+                </div>
+            </article>
+        </section>
+
+        <section id="actividades" class="actividades">
+            <div class="seccion-titulo">
+                <span class="etiqueta">NUESTROS 3 NIVELES ESPERAN POR TI</span>
+                <h2>Conquista el Hebreo Paso a Paso</h2>
+                <p>Haciendo del aprendizaje de tus hijos una experiencia feliz, musical e interactiva.</p>
+            </div>
+        </section>
+
+        <section class="niveles-seccion">
+            <div class="cards-container">
+                <a href="nivel1.html" class="level-card card-lavender">
+                    <div class="card-media">
+                        <img src="img/nivel1-alefato.jpeg" alt="Nivel 1: El Alefato Hebreo">
+                    </div>
+                    <div class="card-info">
+                        <span class="badge-nivel">NIVEL 1</span>
+                        <h3>El Alefato Hebreo</h3>
+                    </div>
+                </a>
+
+                <a href="nivel2.html" class="level-card card-periwinkle">
+                    <div class="card-media">
+                        <img src="img/nivel2-palabras.jpeg" alt="Nivel 2: Mis Primeras Palabras en Hebreo">
+                    </div>
+                    <div class="card-info">
+                        <span class="badge-nivel">NIVEL 2</span>
+                        <h3>Primeras Palabras</h3>
+                    </div>
+                </a>
+
+                <a href="nivel3.html" class="level-card card-sky">
+                    <div class="card-media">
+                        <img src="img/nivel3-cuentos.jpeg" alt="Nivel 3: Cuentos en Hebreo">
+                    </div>
+                    <div class="card-info">
+                        <span class="badge-nivel">NIVEL 3</span>
+                        <h3>Cuentos y Audio</h3>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section id="nosotros" class="promocion">
+            <div class="promocion-contenido">
+                <span class="etiqueta">¿Necesitas asesoría?</span>
+                <h2>Te acompañamos en el aprendizaje del hebreo</h2>
+                <p>
+                    Escríbenos para recibir orientación personalizada para tu familia o tu clase infantil.
+                </p>
+                <a href="mailto:josemafla93@hotmail.com" class="boton boton-claro">
+                    CONTÁCTANOS
+                </a>
+            </div>
+        </section>
+
+        <section id="somos" class="somos">
+            <div class="somos-titulo">
+                <span class="etiqueta">¿Quiénes somos?</span>
+                <h2>Despertamos el amor por el idioma hebreo desde la primera letra</h2>
+                <p>
+                    En MAV Kids acompañamos a niños y niñas de todo el mundo en su camino hacia el hebreo mediante el juego, el sonido y una metodología amigable para cada ritmo.
+                </p>
+                <h2>Nuestra misión</h2>
+                <p>
+                    Creemos que aprender un idioma nuevo no debe sentirse difícil, sino como una aventura llena de curiosidad. Transformamos el descubrimiento del alefato, la lectura de derecha a izquierda y las primeras palabras en hebreo en momentos alegres para compartir en familia.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="pie">
+            <p><i>&copy; 2026 - MAV Kids 🌍 Centro Educativo de Hebreo</i> <span id="app-version" class="version-app"></span></p>
+            <a href="index.html">Página Principal 🏠</a>
+        </div>
+    </footer>
+
+    <script src="js/app.js?v=3.0.0" defer></script>
+    <script src="js/registro.js?v=3.0.0" defer></script>
+</body>
+</html>

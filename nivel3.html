@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nivel 3: Cuentos y Audio en Hebreo | MAV Kids</title>
+    <link rel="icon" type="image/png" href="img/Logo MAV Kids.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Noto+Sans+Hebrew:wght@500;700;800&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css?v=3.0.0">
+    <link rel="stylesheet" href="css/juegos.css?v=3.0.0">
+</head>
+<body>
+
+    <header class="encabezado">
+        <a href="index.html" class="logo-grupo">
+            <img src="img/Logo MAV Kids.png" alt="Logo de MAV Kids" class="logo-img">
+            <div class="logo">MAV<span>Kids</span></div>
+        </a>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navegacion">
+            ☰
+        </button>
+
+        <div class="navegacion" id="navegacion">
+            <nav class="menu">
+                <a href="index.html#inicio">Inicio</a>
+                <a href="index.html#actividades">Nuestros Niveles</a>
+                <a href="index.html#somos">¿Quiénes somos?</a>
+                <a href="login.html" id="enlace-sesion">Iniciar Sesión</a>
+            </nav>
+
+            <div class="header-acciones">
+                <span id="saludo-usuario" class="saludo-usuario oculto"></span>
+                <a href="registro.html" id="boton-registro" class="boton boton-menu">
+                    Regístrate Gratis
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="juego-main tema-n3">
+        <div class="juego-barra-superior">
+            <a href="index.html#actividades" class="enlace-volver">← Volver a Niveles</a>
+            <div class="resumen-progreso">
+                <span class="chip-estado" id="estado-cuentos">📚 0 / 5 cuentos leídos</span>
+            </div>
+        </div>
+
+        <section class="juego-cabecera">
+            <span class="etiqueta">NIVEL 3 • CUENTOS BILINGÜES (<span dir="rtl" lang="he">סִפּוּרִים</span>)</span>
+            <h1>Rincón de Cuentos en Hebreo</h1>
+            <p>
+                Elige una historia, escúchala en hebreo o en español, toca cada palabra mágica para oírla y responde las preguntas al final.
+            </p>
+            <div class="estado-voz-wrap">
+                <span class="chip-voz" id="estado-voz">🔊 Comprobando voces de audio...</span>
+            </div>
+            <div class="barra-progreso-fondo" aria-label="Progreso de lecturas">
+                <div class="barra-progreso-relleno" id="barra-n3"></div>
+            </div>
+        </section>
+
+        <section id="vista-biblioteca">
+            <div class="filtros-grupo" aria-label="Filtrar cuentos">
+                <button type="button" class="btn-pestana activo" data-nivel-cuento="todos">Todos (5)</button>
+                <button type="button" class="btn-pestana" data-nivel-cuento="Fácil">Fácil</button>
+                <button type="button" class="btn-pestana" data-nivel-cuento="Medio">Medio</button>
+            </div>
+
+            <div class="rejilla-cuentos" id="rejilla-cuentos"></div>
+        </section>
+
+        <section class="panel-juego lector-panel oculto" id="vista-lector">
+            <div class="lector-barra">
+                <button type="button" class="btn-secundario" id="btn-volver-biblioteca">← Ver todos los cuentos</button>
+                <div class="lector-controles">
+                    <button type="button" class="btn-acento" id="btn-leer-hebreo">🔊 Escuchar en hebreo</button>
+                    <button type="button" class="btn-secundario" id="btn-leer-espanol">🗣️ En español</button>
+                    <button type="button" class="btn-secundario oculto" id="btn-detener-lectura">⏹ Detener</button>
+                    <button type="button" class="btn-secundario" id="btn-letra-menos" aria-label="Reducir letra">A−</button>
+                    <button type="button" class="btn-secundario" id="btn-letra-mas" aria-label="Aumentar letra">A+</button>
+                    <button type="button" class="btn-secundario" id="btn-modo-papel">🌙 Papel cálido</button>
+                </div>
+            </div>
+
+            <div class="lector-titulo-box">
+                <div class="lector-emoji" id="lector-emoji">☀️🕊️</div>
+                <h2 class="texto-hebreo" id="lector-titulo-he" dir="rtl" lang="he"></h2>
+                <h3 class="lector-subtitulo-es" id="lector-titulo-es"></h3>
+                <span class="chip-estado" id="lector-meta">Fácil • 1 min</span>
+            </div>
+
+            <article class="lector-texto tam-20" id="lector-texto"></article>
+
+            <div class="palabras-magicas" id="palabras-magicas">
+                <h3>✨ Palabras mágicas del cuento (toca 🔊 para escuchar)</h3>
+                <ul id="lista-magicas"></ul>
+            </div>
+
+            <div class="comprension-box">
+                <h3>🌟 ¿Qué aprendimos en este cuento?</h3>
+                <div id="contenedor-preguntas"></div>
+                <div class="mensaje-feedback" id="cuento-feedback" role="status" aria-live="polite"></div>
+                <div class="acciones-juego acciones-nav">
+                    <button type="button" class="btn-secundario" id="btn-marcar-leido">✅ Marcar como leído</button>
+                </div>
+            </div>
+
+            <div class="lector-pie-nav">
+                <button type="button" class="btn-secundario" id="btn-cuento-ant">← Cuento anterior</button>
+                <button type="button" class="btn-acento" id="btn-cuento-sig">Siguiente cuento →</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="pie">
+            <p><i>&copy; 2026 - MAV Kids 🌍 Centro Educativo de Hebreo</i> <span id="app-version" class="version-app"></span></p>
+            <a href="index.html">Página Principal 🏠</a>
+        </div>
+    </footer>
+
+    <script src="js/app.js?v=3.0.0" defer></script>
+    <script src="js/registro.js?v=3.0.0" defer></script>
+    <script src="js/nivel3.js?v=3.0.0" defer></script>
+</body>
+</html>
